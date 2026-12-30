@@ -44,8 +44,6 @@ Download `index.html` and open it in a browser. There is nothing to install or b
 - The music is embedded in the file and plays once. Browsers block sound until someone taps, so the page opens with "Tap to open".
 - The page loads a Cloudflare Web Analytics script that came with the original file.
 
-## Credits
+## Music
 
-Music: background music from the *Dar-e-Nijaat* soundtrack. It belongs to its owners.
-
-The original "bouquet of words" was made by [slovami.uz](https://slovami.uz) ([Instagram](https://instagram.com/slovami.uz)). This version adds the "Happy birthday" lettering, the tag text, and the zoom and pan controls.
+Background music from the *Dar-e-Nijaat* soundtrack. It belongs to its owners.
