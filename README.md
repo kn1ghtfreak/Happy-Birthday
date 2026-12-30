@@ -16,6 +16,8 @@ The bouquet takes about 12 seconds to grow. Then zoom in and read it.
 | Jump in / back out | Double-click | Double-tap |
 | Move around while zoomed in | Drag | Drag |
 | Turn the bouquet at normal size | Drag | Drag |
+| Play it again | Repeat button | Repeat button |
+| Music on or off | Music note button | Music note button |
 
 ## Change the words
 
@@ -38,9 +40,12 @@ Download `index.html` and open it in a browser. There is nothing to install or b
 - Plain HTML and JavaScript with WebGL 2, and no libraries.
 - Each word is a small textured rectangle placed along the curve of a petal, stem, leaf or ribbon.
 - The font is embedded in the file.
-- The page restarts the animation every 26 seconds, except while you are zoomed in.
+- The bouquet grows once and stays. The Repeat button plays it again from the start.
+- The music is embedded in the file and plays once. Browsers block sound until someone taps, so the page opens with "Tap to open".
 - The page loads a Cloudflare Web Analytics script that came with the original file.
 
 ## Credits
+
+Music: background music from the *Dar-e-Nijaat* soundtrack. It belongs to its owners.
 
 The original "bouquet of words" was made by [slovami.uz](https://slovami.uz) ([Instagram](https://instagram.com/slovami.uz)). This version adds the "Happy birthday" lettering, the tag text, and the zoom and pan controls.
